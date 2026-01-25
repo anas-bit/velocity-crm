@@ -13,11 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Velocity CRM | High-Performance Sales Platform",
-  description: "The enterprise-grade CRM built for speed. Zero latency deal management, AI-driven insights, and secure sales pipelines.",
-  icons: {
-    icon: "/brand/stratenext-icon.png",
-  },
+  title: "Velocity CRM | A StrateNext Product",
+  description: "High-velocity Sales and Relationship Management by StrateNext",
 };
 
 export default function RootLayout({
