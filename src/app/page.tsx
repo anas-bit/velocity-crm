@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import { Zap, Shield, Rocket, BarChart3, ArrowRight, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
